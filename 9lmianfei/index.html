@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l免费网页版官网_网页版免费入口_在线使用免下载</title>
+<meta name="description" content="9l免费网页版官网是免下载的在线使用入口，提供在线工具、内容创作与互动体验，浏览器打开即可免费使用，电脑手机网页版数据同步。">
+<meta name="keywords" content="9l免费网页版官网,9l网页版,免费网页版入口,在线使用免下载">
+<meta name="theme-color" content="#1B5AF0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%231B5AF0'/><text x='32' y='42' font-size='30' font-family='sans-serif' font-weight='700' fill='white' text-anchor='middle'>9l</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9l免费网页版官网",
+  "url": "https://www.9l-web.com/",
+  "description": "9l免费网页版官网，免下载的在线使用入口，提供在线工具、内容创作与互动体验。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9l免费网页版官网",
+    "email": "support@9l-web.com"
+  }
+}
+</script>
+<style>
+  :root{
+    --primary:#1B5AF0;
+    --primary-2:#3E7CFF;
+    --accent:#00C2A8;
+    --ink:#17202E;
+    --ink-2:#4A5568;
+    --line:#E3E8F2;
+    --bg:#F6F8FC;
+    --card:#FFFFFF;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(23,32,46,.09);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    font-size:1rem;
+    line-height:1.78;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul,ol{list-style:none;margin:0;padding:0}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .container{width:min(1120px,92vw);margin-inline:auto}
+
+  /* ---------- 顶部导航 ---------- */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{
+    position:relative;
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    padding:.62rem 0;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-size:1rem;font-weight:800;letter-spacing:.01em;
+    color:var(--ink);
+    white-space:nowrap;
+  }
+  .logo .mark{
+    width:2rem;height:2rem;border-radius:.65rem;flex:none;
+    display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    color:#fff;font-size:.92rem;font-weight:800;letter-spacing:-.02em;
+  }
+  .logo .tail{color:var(--primary)}
+  .nav ul{display:flex;align-items:center;gap:1.5rem}
+  .nav a{
+    font-size:.95rem;color:var(--ink-2);
+    padding:.2rem 0;border-bottom:2px solid transparent;
+    transition:color .2s,border-color .2s;
+  }
+  .nav a:hover{color:var(--primary);border-bottom-color:var(--primary)}
+  .nav-toggle{
+    display:none;align-items:center;justify-content:center;
+    width:2.6rem;height:2.4rem;
+    border:1px solid var(--line);border-radius:.7rem;
+    background:#fff;color:var(--ink);font-size:.88rem;cursor:pointer;
+    transition:border-color .2s,color .2s;
+  }
+  .nav-toggle:hover{border-color:var(--primary);color:var(--primary)}
+
+  /* ---------- 首屏 ---------- */
+  .hero{
+    padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,6vw,3.6rem);
+    background:
+      radial-gradient(900px 520px at 12% -10%,rgba(27,90,240,.16),transparent 62%),
+      radial-gradient(760px 460px at 92% 4%,rgba(0,194,168,.16),transparent 58%),
+      linear-gradient(180deg,#FFFFFF 0%,var(--bg) 100%);
+  }
+  .hero-grid{display:grid;gap:2.2rem;align-items:center;grid-template-columns:1fr}
+  .eyebrow{
+    margin:0 0 .7rem;font-size:.78rem;font-weight:700;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+  }
+  .hero h1{
+    margin:0;font-size:clamp(1.85rem,5.2vw,3rem);
+    line-height:1.24;letter-spacing:-.01em;
+  }
+  .hero h1 span{color:var(--primary)}
+  .lead{margin:1rem 0 0;color:var(--ink-2);font-size:clamp(.96rem,1.7vw,1.06rem);max-width:44rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+    padding:.72rem 1.55rem;border-radius:999px;
+    font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;
+    transition:transform .22s,box-shadow .22s,border-color .22s,color .22s,background .22s;
+  }
+  .btn-primary{
+    background:linear-gradient(135deg,var(--primary),var(--primary-2));
+    color:#fff;box-shadow:0 10px 22px rgba(27,90,240,.28);
+  }
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(27,90,240,.34)}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-2px)}
+  .btn.small{padding:.5rem 1.1rem;font-size:.86rem}
+  .stats{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.9rem}
+  .stats li{
+    display:flex;flex-direction:column;gap:.1rem;
+    background:#fff;border:1px solid var(--line);border-radius:12px;
+    padding:.65rem 1rem;min-width:6.6rem;
+  }
+  .stats strong{font-size:1rem;color:var(--primary)}
+  .stats span{font-size:.76rem;color:var(--ink-2);line-height:1.4}
+  .window{
+    background:#fff;border:1px solid var(--line);border-radius:18px;
+    box-shadow:var(--shadow);overflow:hidden;transform:rotate(-1.4deg);
+  }
+  .window-bar{
+    display:flex;gap:.42rem;padding:.7rem .95rem;
+    background:#F2F5FC;border-bottom:1px solid var(--line);
+  }
+  .window-bar i{width:.55rem;height:.55rem;border-radius:50%;background:#C9D4EE}
+  .window-body{display:flex;flex-direction:column;gap:.8rem;padding:1.15rem}
+  .line{display:block;height:.72rem;border-radius:999px;background:linear-gradient(90deg,#E5ECFB,#F4F7FE)}
+  .w-70{width:70%}.w-90{width:90%}.w-55{width:55%}.w-80{width:80%}
+  .chip-row{display:flex;gap:.6rem;margin-top:.2rem}
+  .chip-row i{
+    height:1.9rem;flex:1;border-radius:.6rem;
+    background:linear-gradient(135deg,rgba(27,90,240,.16),rgba(0,194,168,.16));
+  }
+
+  /* ---------- 通用板块 ---------- */
+  .section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+  .section-alt{background:linear-gradient(180deg,#FFFFFF,#F1F5FD)}
+  .section-head{max-width:46rem}
+  .section-head h2{
+    margin:.15rem 0 .6rem;font-size:clamp(1.4rem,3.4vw,2rem);line-height:1.36;
+  }
+  .section-head .sub{margin:0;color:var(--ink-2);font-size:.97rem}
+
+  /* ---------- 筛选与功能卡片 ---------- */
+  .filters{
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;align-items:center;
+    margin:1.8rem 0 .9rem;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:.5rem}
+  .tag{
+    padding:.42rem 1rem;border-radius:999px;font-size:.85rem;cursor:pointer;
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    transition:background .2s,color .2s,border-color .2s,transform .2s;
+  }
+  .tag:hover{border-color:var(--primary);color:var(--primary)}
+  .tag.active{background:var(--primary);border-color:var(--primary);color:#fff;transform:translateY(-1px)}
+  .search input{
+    width:min(280px,70vw);
+    padding:.55rem 1rem;border-radius:999px;
+    border:1px solid var(--line);background:#fff;color:var(--ink);
+    font-size:.88rem;font-family:inherit;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  .search input::placeholder{color:#98A2B8}
+  .search input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(27,90,240,.14);outline:none}
+  .notice{min-height:1.4rem;font-size:.83rem;color:var(--ink-2);margin-bottom:.6rem}
+  .card-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+  .card{
+    display:flex;flex-direction:column;gap:.55rem;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#CBD8F7}
+  .card.is-hidden{display:none}
+  .card-icon{
+    width:2.5rem;height:2.5rem;border-radius:.85rem;display:grid;place-items:center;
+    background:linear-gradient(135deg,rgba(27,90,240,.14),rgba(0,194,168,.16));
+    color:var(--primary);font-size:1.1rem;
+  }
+  .card h3{margin:.2rem 0 0;font-size:1.06rem}
+  .card p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+  .card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+  .like,.fav{
+    display:inline-flex;align-items:center;gap:.35rem;
+    padding:.32rem .82rem;border-radius:999px;
+    font-size:.8rem;font-family:inherit;cursor:pointer;
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    transition:background .2s,color .2s,border-color .2s,transform .2s;
+  }
+  .like:hover,.fav:hover{border-color:var(--primary);color:var(--primary);transform:translateY(-1px)}
+  .like.liked{background:rgba(27,90,240,.1);border-color:var(--primary);color:var(--primary)}
+  .fav.active{background:rgba(0,194,168,.12);border-color:var(--accent);color:#0A8575}
+
+  /* ---------- 步骤 ---------- */
+  .steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:1.8rem}
+  .steps li{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.35rem;position:relative;overflow:hidden;
+    transition:transform .25s,box-shadow .25s;
+  }
+  .steps li:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .step-no{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.1em;
+    color:var(--accent);margin-bottom:.4rem;
+  }
+  .steps h3{margin:0 0 .4rem;font-size:1.04rem}
+  .steps p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+  /* ---------- 更新资讯 ---------- */
+  .news-list{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fit,minmax(275px,1fr));margin-top:1.8rem}
+  .news{
+    display:flex;flex-direction:column;overflow:hidden;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    transition:transform .25s,box-shadow .25s,border-color .25s;
+  }
+  .news:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#CBD8F7}
+  .news img{width:100%;aspect-ratio:16/10;object-fit:cover}
+  .news-body{display:flex;flex-direction:column;gap:.45rem;padding:1.05rem 1.2rem 1.25rem}
+  .news time{font-size:.78rem;color:var(--ink-2);letter-spacing:.04em}
+  .news h3{margin:0;font-size:1rem;line-height:1.5}
+  .news p{margin:0;font-size:.89rem;color:var(--ink-2)}
+  .news .card-actions{margin-top:.5rem}
+
+  /* ---------- FAQ ---------- */
+  .faq-list{display:grid;gap:.75rem;margin-top:1.8rem;max-width:56rem}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    overflow:hidden;transition:border-color .25s,box-shadow .25s;
+  }
+  .faq-item.open{border-color:#CBD8F7;box-shadow:var(--shadow)}
+  .faq-q{
+    width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    padding:1rem 1.2rem;background:transparent;border:none;cursor:pointer;
+    font-family:inherit;font-size:.98rem;font-weight:600;color:var(--ink);text-align:left;
+  }
+  .faq-q:hover{color:var(--primary)}
+  .faq-q .chev{
+    flex:none;width:1.5rem;height:1.5rem;border-radius:50%;
+    display:grid;place-items:center;font-weight:700;
+    background:rgba(27,90,240,.1);color:var(--primary);
+    transition:transform .25s,background .25s;
+  }
+  .faq-item.open .chev{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.2rem 1.15rem}
+  .faq-item.open .faq-a{display:block}
+  .faq-a p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+  /* ---------- 页脚 ---------- */
+  .site-footer{background:#101A2B;color:#C8D2E4;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem}
+  .footer-grid{display:grid;gap:1.8rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .site-footer .logo{color:#fff}
+  .site-footer .logo .tail{color:#7FA8FF}
+  .footer-about{margin:.8rem 0 1rem;font-size:.9rem;color:#96A3BB;max-width:26rem}
+  .footer-title{margin:0 0 .8rem;font-size:.95rem;color:#fff;letter-spacing:.04em}
+  .footer-links li{margin-bottom:.45rem}
+  .footer-links a{font-size:.9rem;color:#96A3BB;transition:color .2s}
+  .footer-links a:hover{color:#7FA8FF}
+  .site-footer .btn-ghost{background:transparent;border-color:rgba(255,255,255,.24);color:#E6EDFA}
+  .site-footer .btn-ghost:hover{border-color:#7FA8FF;color:#7FA8FF}
+  .copyright{
+    margin-top:2rem;padding-top:1.1rem;
+    border-top:1px solid rgba(255,255,255,.1);
+    font-size:.82rem;color:#8295B4;
+  }
+
+  /* ---------- 浮动元素 ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:5.4rem;transform:translate(-50%,18px);
+    background:var(--ink);color:#fff;padding:.68rem 1.25rem;border-radius:999px;
+    font-size:.86rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;
+    z-index:95;max-width:88vw;text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;z-index:90;
+    width:2.85rem;height:2.85rem;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;
+    font-size:1.05rem;box-shadow:0 10px 22px rgba(27,90,240,.32);
+    opacity:0;transform:translateY(12px);pointer-events:none;
+    transition:opacity .28s,transform .28s;
+  }
+  #toTop.show{opacity:1;transform:none;pointer-events:auto}
+
+  /* ---------- 响应式 ---------- */
+  @media (min-width:1024px){
+    .hero-grid{grid-template-columns:1.08fr .92fr;gap:2.6rem}
+  }
+  @media (max-width:768px){
+    body{font-size:.98rem}
+    .nav-toggle{display:inline-flex}
+    .nav{
+      position:absolute;left:0;right:0;top:100%;
+      display:none;background:#fff;
+      border-bottom:1px solid var(--line);
+      box-shadow:0 12px 26px rgba(23,32,46,.08);
+      padding:.3rem 0 .8rem;
+    }
+    .nav.open{display:block}
+    .nav ul{flex-direction:column;align-items:stretch;gap:0}
+    .nav a{display:block;padding:.78rem 1rem;border-bottom:1px solid var(--line);border-radius:0}
+    .nav li:last-child a{border-bottom:none}
+    .filters{flex-direction:column;align-items:stretch}
+    .search input{width:100%}
+    .stats li{flex:1 1 6.2rem}
+  }
+  @media (max-width:480px){
+    .hero{padding-top:2.2rem}
+    .btn{padding:.66rem 1.25rem;font-size:.9rem}
+    .card{padding:1.1rem}
+    .steps li{padding:1.15rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#home" aria-label="9l免费网页版官网 首页">
+      <span class="mark" aria-hidden="true">9l</span>
+      <span>免费<span class="tail">网页版官网</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home">首页</a></li>
+        <li><a href="#features">功能模块</a></li>
+        <li><a href="#guide">上手指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">免费网页版 · 即开即用</p>
+        <h1>9l免费网页版官网</h1>
+        <p class="lead">打开浏览器就能进入的免费网页版工作台。9l 把在线工具、内容创作与互动体验整合进同一个入口，免下载、免安装，电脑、平板与手机浏览器自动适配，同一账号下数据实时同步。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#features">查看功能模块</a>
+          <a class="btn btn-ghost" href="#guide">三步上手指南</a>
+        </div>
+        <ul class="stats">
+          <li><strong>免下载</strong><span>浏览器直接打开</span></li>
+          <li><strong>三端适配</strong><span>手机 · 平板 · 电脑</span></li>
+          <li><strong>免费开放</strong><span>核心功能不限次</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="window">
+          <div class="window-bar"><i></i><i></i><i></i></div>
+          <div class="window-body">
+            <span class="line w-70"></span>
+            <span class="line w-90"></span>
+            <span class="line w-55"></span>
+            <span class="line w-80"></span>
+            <div class="chip-row"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">核心功能</p>
+        <h2>9l免费网页版官网里能做什么</h2>
+        <p class="sub">全部模块在网页端完整开放，不必安装客户端，也不用担心设备性能；换一台浏览器重新登录，进度依旧留在原处。</p>
+      </div>
+
+      <div class="filters">
+        <div class="tags" role="group" aria-label="功能分类筛选">
+          <button class="tag active" type="button" data-filter="all">全部</button>
+          <button class="tag" type="button" data-filter="tools">在线工具</button>
+          <button class="tag" type="button" data-filter="create">内容创作</button>
+          <button class="tag" type="button" data-filter="play">互动体验</button>
+          <button class="tag" type="button" data-filter="team">效率协作</button>
+        </div>
+        <div class="search">
+          <label class="sr-only" for="searchInput">搜索功能模块</label>
+          <input id="searchInput" type="search" placeholder="搜索功能模块，例如：批量、素材…" autocomplete="off">
+        </div>
+      </div>
+      <p class="notice" id="filterNotice" role="status" aria-live="polite"></p>
+
+      <div class="card-grid" id="featureGrid">
+
+        <article class="card" data-tags="tools team" data-title="在线工具箱">
+          <div class="card-icon" aria-hidden="true">⚙</div>
+          <h3>在线工具箱</h3>
+          <p>格式转换、文本整理、批量重命名等常用小工具集中在网页版同一处，点开就能用，处理结果直接下载到本地，无需安装任何插件。</p>
+          <div class="card-actions">
+            <button class="like" type="button" data-count="412" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">412</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="create" data-title="极速创作台">
+          <div class="card-icon" aria-hidden="true">✎</div>
+          <h3>极速创作台</h3>
+          <p>轻量模板搭配可编辑素材，网页版里即可完成排版、预览与导出，改动实时保存，中途关闭页面也不会丢失已完成的内容。</p>
+          <div class="card-actions">
+            <button class="like" type="button" data-count="356" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">356</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="play" data-title="互动内容中心">
+          <div class="card-icon" aria-hidden="true">▶</div>
+          <h3>互动内容中心</h3>
+          <p>开放的互动内容与轻量小游戏集中在此，免费网页版入口随时进入，首次加载后再次打开更快，手机端操作同样顺滑。</p>
+          <div class="card-actions">
+            <button class="like" type="button" data-count="588" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">588</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="create tools" data-title="云端素材库">
+          <div class="card-icon" aria-hidden="true">☁</div>
+          <h3>云端素材库</h3>
+          <p>收藏的模板、图片与文案片段自动归档到云端，网页版在任意设备登录后同步，换电脑时不用重新翻找与整理旧素材。</p>
+          <div class="card-actions">
+            <button class="like" type="button" data-count="271" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">271</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="team" data-title="协作空间">
+          <div class="card-icon" aria-hidden="true">⇄</div>
+          <h3>协作空间</h3>
+          <p>生成一条链接就能邀请同伴进入同一个网页版空间，支持访问权限设置与评论标注，任务分工与进度变化一目了然。</p>
+          <div class="card-actions">
+            <button class="like" type="button" data-count="198" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">198</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="tools team" data-title="数据看板">
+          <div class="card-icon" aria-hidden="true">▤</div>
+          <h3>数据看板</h3>
+          <p>访问量、完成度与分享次数实时汇总成图表，网页版直接查看趋势，帮助你判断哪一项功能更适合当下的使用节奏。</p>
+          <div class="card-actions">
+            <button class="like" type="button" data-count="243" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">243</span></button>
+            <button class="fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guide">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">使用流程</p>
+        <h2>三步进入免费网页版入口</h2>
+        <p class="sub">不需要下载安装包，也不用填写复杂资料，按下面的顺序操作即可开始在线使用。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-no">STEP 01</span>
+          <h3>打开官网地址</h3>
+          <p>在浏览器地址栏输入 9l 免费网页版官网的地址，页面会按当前屏幕宽度自动切换布局，横屏与竖屏都能正常浏览。</p>
+        </li>
+        <li>
+          <span class="step-no">STEP 02</span>
+          <h3>挑选功能模块</h3>
+          <p>从工具箱、创作台或互动内容中心里挑出需要的模块，核心功能在免费网页版中直接开放，随用随走。</p>
+        </li>
+        <li>
+          <span class="step-no">STEP 03</span>
+          <h3>登录并同步进度</h3>
+          <p>用同一账号登录后，收藏、草稿与处理记录会在各端网页版自动同步，手机开始的内容可以在电脑上接着完成。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">更新与解析</p>
+        <h2>近期动态与网页版解析</h2>
+        <p class="sub">关于在线使用体验的改动、参数与观察，都会在这里持续记录，方便你了解 9l 免费网页版的迭代方向。</p>
+      </div>
+      <div class="news-list">
+
+        <article class="news">
+          <img src="https://picsum.photos/seed/9lweb1/640/400" alt="9l免费网页版官网首页加载速度优化的界面示意" loading="lazy" width="640" height="400">
+          <div class="news-body">
+            <time datetime="2026-12-18">2026年12月18日</time>
+            <h3>网页版加载优化上线，首屏打开时间缩短至 1.2 秒</h3>
+            <p>本次调整重构了静态资源的加载顺序，免费网页版入口在弱网环境下的首屏时间由约 2.4 秒压缩到 1.2 秒左右。移动端浏览器同步启用延迟加载，滚动过程不再出现整页重排。</p>
+            <div class="card-actions">
+              <button class="like" type="button" data-count="86" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://picsum.photos/seed/9lweb2/640/400" alt="9l网页版在线工具箱批量处理功能的操作界面" loading="lazy" width="640" height="400">
+          <div class="news-body">
+            <time datetime="2026-12-09">2026年12月09日</time>
+            <h3>在线工具模块新增 12 项批量处理能力</h3>
+            <p>批量转换、批量重命名与批量压缩加入工具箱，网页版里一次选取多个文件即可排队处理。任务进度在页面顶部实时显示，完成后的结果打包下载，全程无需安装插件。</p>
+            <div class="card-actions">
+              <button class="like" type="button" data-count="54" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">54</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news">
+          <img src="https://picsum.photos/seed/9lweb3/640/400" alt="9l免费网页版入口互动内容中心免注册试用页面" loading="lazy" width="640" height="400">
+          <div class="news-body">
+            <time datetime="2026-11-27">2026年11月27日</time>
+            <h3>互动内容中心开放免费网页版入口</h3>
+            <p>互动内容中心不再要求先注册，打开网页版即可体验基础项目。登录之后，收藏与历史记录会合并进账号，跨设备继续未完成的内容，入口位置也做了更直观的调整。</p>
+            <div class="card-actions">
+              <button class="like" type="button" data-count="132" aria-pressed="false"><span aria-hidden="true">♥</span> <span class="num">132</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于 9l 免费网页版的疑问解答</h2>
+        <p class="sub">使用过程中最常被问到的几个问题，集中整理在这里，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9l免费网页版需要下载安装吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>不需要。9l免费网页版官网提供的是纯网页端入口，在浏览器中打开就能使用，既不占用本地存储空间，也不必等待安装包更新。手机、平板与电脑浏览器都可以访问。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费网页版与客户端的功能有差别吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>日常用到的工具、创作与互动模块在网页版中都能完成。网页版的优势是跨设备与免安装；如果需要进行文件量较大的批处理，推荐在电脑浏览器里操作，体验会更从容。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机浏览器使用网页版会卡顿吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>页面采用响应式布局，会依据屏幕宽度重新排布模块，图片与脚本按需加载。在 4G 及以上网络环境中，免费网页版入口的常规操作保持流畅；网络较差时可以先用 Wi-Fi 打开。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页版入口打不开应该怎么处理？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>可以先刷新页面或更换浏览器内核再试，然后确认浏览器是否拦截了脚本、缓存是否过期。若情况持续，清除对应站点的缓存后重新访问官网地址，一般即可恢复正常。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">网页版里产生的数据安全吗？<span class="chev" aria-hidden="true">+</span></button>
+          <div class="faq-a">
+            <p>草稿与收藏保存在账号的云空间中，传输过程经过加密处理；未登录状态下产生的临时记录只保留在当前浏览器。分享出去的链接可以设置访问权限，也可以随时关闭。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="logo">
+        <span class="mark" aria-hidden="true">9l</span>
+        <span>免费<span class="tail">网页版官网</span></span>
+      </p>
+      <p class="footer-about">9l免费网页版官网 · 免下载的在线使用入口，持续打磨网页版体验，让工具、创作与互动在同一处顺畅衔接。</p>
+      <button class="btn btn-ghost small" type="button" id="copyLink">复制官网链接</button>
+    </div>
+    <nav aria-label="页脚导航">
+      <h3 class="footer-title">快速导航</h3>
+      <ul class="footer-links">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#features">功能模块</a></li>
+        <li><a href="#guide">上手指南</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3 class="footer-title">联系与支持</h3>
+      <ul class="footer-links">
+        <li>邮箱：support@9l-web.com</li>
+        <li>服务时间：周一至周日 09:00–21:00</li>
+        <li>反馈渠道：官网意见入口</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container copyright">© 2026 9l免费网页版官网 · 站内内容用于功能说明与使用体验介绍</div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function () {
+  /* 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('mainNav');
+  if (navToggle && nav) {
+    navToggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    nav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '菜单';
+      });
+    });
+  }
+
+  /* Toast 提示 */
+  var toastTimer;
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2200);
+  }
+
+  /* 功能模块筛选与搜索 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featureGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var notice = document.getElementById('filterNotice');
+  var activeFilter = 'all';
+
+  function applyFilters() {
+    var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+    var visible = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var title = card.getAttribute('data-title') || '';
+      var text = (title + ' ' + card.textContent).toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || text.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.classList.toggle('is-hidden', !show);
+      if (show) visible++;
+    });
+    if (notice) {
+      notice.textContent = visible === 0
+        ? '没有找到匹配的功能模块，换个分类或关键词再试试。'
+        : '当前显示 ' + visible + ' 个功能模块';
+    }
+  }
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter') || 'all';
+      applyFilters();
+    });
+  });
+  if (searchInput) searchInput.addEventListener('input', applyFilters);
+  applyFilters();
+
+  /* 点赞计数 */
+  Array.prototype.slice.call(document.querySelectorAll('.like')).forEach(function (btn) {
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    btn.addEventListener('click', function () {
+      var liked = btn.classList.toggle('liked');
+      var val = liked ? base + 1 : base;
+      btn.setAttribute('data-count', String(val));
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = btn.querySelector('.num');
+      if (num) num.textContent = String(val);
+      if (liked) showToast('已为这一项点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.fav')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，登录后可在各端同步' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function (q) {
+    q.addEventListener('click', function () {
+      var item = q.closest('.faq-item');
+      if (!item) return;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制官网链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var url = window.location.href;
+      var done = function () { showToast('官网链接已复制，可以分享给朋友了'); };
+      var fail = function () { showToast('复制失败，请手动复制地址栏中的链接'); };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(done, function () {
+          fallbackCopy(url) ? done() : fail();
+        });
+      } else {
+        fallbackCopy(url) ? done() : fail();
+      }
+    });
+  }
+  function fallbackCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if (toTop) {
+    window.addEventListener('scroll', function () {
+      toTop.classList.toggle('show', window.scrollY > 480);
+    }, { passive: true });
+    toTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
